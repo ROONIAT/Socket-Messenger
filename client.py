@@ -39,8 +39,6 @@ if __name__ == "__main__":
     asyncio.run(main())
 
 
-
-
 #Implementation of Phase 1&2
 """
 async def receive_messages(websocket):
